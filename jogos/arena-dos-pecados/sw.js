@@ -1,4 +1,4 @@
-const CACHE_NAME = "arena-dos-pecados-v1";
+const CACHE_NAME = "arena-dos-pecados-v2";
 
 const APP_SHELL = [
   "./",
