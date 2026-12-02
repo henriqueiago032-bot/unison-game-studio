@@ -1,11 +1,11 @@
-const CACHE_NAME = "arena-dos-pecados-v1";
+const CACHE_NAME = "arena-dos-pecados-v3";
 
 const APP_SHELL = [
   "./",
   "./index.html",
   "./index.js",
   "./index.wasm",
-  "./index.pck",
+  "./index-v2.pck",
   "./index.audio.worklet.js",
   "./index.audio.position.worklet.js",
   "./index.icon.png",
